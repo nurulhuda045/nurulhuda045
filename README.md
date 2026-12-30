@@ -2,7 +2,7 @@
 
 ### :woman_technologist: About Me 
 - 👨‍💻 Pronouns: He/Him
-- 💼 I’m currently working as a <strong>Senior Software Engineer</strong> at [OSI Digital](osidigital.com).
+- 💼 I’m currently working as a <strong>SDE2</strong> at [Swiggy](https://www.swiggy.com/) on Warehouse Management System.
 - 👨‍🏫 I love teaching learners and have mentored 50+ junior devs. 
 - 🧭 I love exploring and working both in frontend and backend.
 - 🎭 I love attending tech events and connecting with people.
